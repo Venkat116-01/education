@@ -1,0 +1,93 @@
+.testimonials{
+    margin: 80px auto;
+    padding: 0 80px;
+    position: relative;
+}
+.next-btn, .back-btn{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    padding: 15px;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    background: rgba(40, 58, 225, 0.932);
+    cursor: pointer;
+    width: 50px;
+
+}
+.back-btn{
+    left: 0;
+    right: auto;
+}   
+.slider{
+    overflow: hidden;
+
+}
+.slider ul{
+    display: flex;
+    width: 200%;
+    overflow-x: hidden;
+    transform: 0.5s;
+    transform: translateX(-25%);
+
+}
+.slider ul li{
+    
+    list-style: none;
+    width: 50%;
+    padding: 20px;
+    border-radius: 20px;
+}
+.slide{
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    border-radius: 10px;
+    color: #192718;
+    line-height: 1.2;
+    background: rgb(149, 193, 184);
+
+}
+.slide img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 4px solid #2c3cb7;
+}
+.user-info{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.user-info h3{
+    color: #3eac89;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* Default styling for slides */
+.slider ul {
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  transition: transform 0.5s ease;
+}
+
+.slider li {
+  flex: 0 0 25%; /* show 1 card per 25% width */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.slider li:hover {
+  transform: scale(1.05); /* slightly zoom */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+   background: rgb(110, 159, 149);
+ 
+}
+

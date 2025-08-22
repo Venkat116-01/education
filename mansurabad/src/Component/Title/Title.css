@@ -1,0 +1,16 @@
+.title{
+    text-align: center;
+    color: #212EA0;
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 70px  0;
+}
+.title h2{
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 5px;
+    color: #000f38;
+    text-transform: none;
+}
